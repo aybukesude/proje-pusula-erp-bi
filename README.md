@@ -14,7 +14,7 @@ Marmara Gıda Dağıtım A.Ş. (hayali şirket) için sipariş–stok–teslimat
 | Kısıtlar | 4,8 milyon TL bütçe · 24 hafta · go-live en geç 1 Ağustos 2027 |
 | Rolüm | Project Manager + Business Analyst |
 
-Detaylı vaka tanımı: [docs/00-vaka/Vaka_Tanimi.md](docs/00-vaka/Vaka_Tanimi.md)
+Detaylı vaka tanımı: [docs/00-vaka/Vaka_Tanimi.md](docs/00-vaka/Vaka_Tanimi.md) · Vaka özeti: [DL-01 (PDF)](docs/01-baslatma/DL-01_Vaka_Ozeti_v1.0.pdf)
 
 ## Yol Haritası ve İlerleme
 

@@ -2,7 +2,7 @@
 
 **Proje:** Marmara Gıda Dağıtım A.Ş. – ERP & BI Dönüşümü (simüle vaka çalışması)
 **Rol:** Proje Yöneticisi (PM) + İş Analisti (BA)
-**Sürüm:** v0.4 · **Son güncelleme:** 13 Aralık 2026
+**Sürüm:** v0.5 · **Son güncelleme:** 15 Aralık 2026
 
 ---
 
@@ -83,7 +83,7 @@ Risk Register, Planlama aşamasında oluşturulacak. Üst düzey riskler Project
 
 | No | Doküman | Aşama | Araç | Durum |
 |---|---|---|---|---|
-| DL-01 | Vaka Özeti | Başlatma | Word | v0.2 – incelemede |
+| DL-01 | Vaka Özeti | Başlatma | Word + PDF | v1.0 – Onaylandı |
 | DL-02 | Paydaş Analizi ve Haritası (Stakeholder Register & Map) | Başlatma | Excel + draw.io | Başlamadı |
 | DL-03 | Proje Başlatma Belgesi (Project Charter) | Başlatma | Word | Başlamadı |
 | DL-04 | AS-IS / TO-BE Süreç Akışları | İş Analizi | draw.io | Başlamadı |
@@ -108,5 +108,5 @@ Risk Register, Planlama aşamasında oluşturulacak. Üst düzey riskler Project
 |---|---|---|---|
 | A-01 | Proje reposu ve doküman yapısını kur | Gün 1 | Tamamlandı |
 | A-02 | Vaka analizi | Gün 1 | Tamamlandı |
-| A-03 | Vaka Özeti'ni onaylat (DL-01 → v1.0) | Gün 2 | Devam ediyor |
-| A-04 | Project Charter taslağı (DL-03) | Gün 2–3 | Bekliyor |
+| A-03 | Vaka Özeti'ni onaylat (DL-01 → v1.0) | Gün 2 | Tamamlandı |
+| A-04 | Project Charter taslağı (DL-03) | Gün 2–3 | Devam ediyor |
